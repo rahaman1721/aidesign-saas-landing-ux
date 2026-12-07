@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/animated-banner.svg" width="100%" alt="AIDesign — AI SaaS Landing UX" />
+</div>
+
 # ⚡ AIDesign — High-Converting AI SaaS Platform Landing Page
 
 <div align="center">
