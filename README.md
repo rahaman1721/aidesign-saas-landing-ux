@@ -161,8 +161,7 @@ Designed in Figma with strict 12-column responsive grid alignment, subtle radial
 
 </div>
 
-### 🔍 ATS Search Tags & Hiring Hashtags
-#UIUXDesigner #SaaSDesign #CRO #LandingPageDesign #Figma #ChennaiJobs #MaduraiJobs #SingaporeJobs #DubaiJobs #ImmediateJoiner
+<!-- Technical & Role Keywords: UIUXDesigner, SaaSDesign, CRO, LandingPageDesign, Figma, ChennaiJobs, MaduraiJobs, SingaporeJobs, DubaiJobs, ImmediateJoiner -->
 
 <div align="center">
   <sub>Designed, Engineered & Security-Verified by Obaidhur Rahaman © 2026</sub>
