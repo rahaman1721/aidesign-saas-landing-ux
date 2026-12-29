@@ -1,0 +1,16 @@
+{
+  "product": "AIDesign SaaS Landing",
+  "theme": "dark-conversion",
+  "color": {
+    "backgroundPrimary": "#090D16",
+    "surfaceCard": "#111827",
+    "accentPrimary": "#8B5CF6",
+    "accentSuccess": "#00D26A",
+    "ctaMagenta": "#FF007A",
+    "textPrimary": "#F8FAFC",
+    "textSecondary": "#CBD5E1"
+  },
+  "spacing": { "baseUnit": 8, "sectionVertical": 80, "cardPadding": 24 },
+  "typography": { "displayFont": "Plus Jakarta Sans", "bodyFont": "Inter", "monoFont": "JetBrains Mono" },
+  "radius": { "card": 16, "button": 12, "pill": 999 }
+}
